@@ -39,14 +39,21 @@
         
         .logo img {
             display: block;
-            height: 52px;
-            width: auto;
+            box-sizing: border-box;
+            width: 58px;
+            height: 58px;
+            padding: 8px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
             object-fit: contain;
         }
 
         @media (max-width: 1023px) {
             .logo img {
-                height: 40px;
+                width: 46px;
+                height: 46px;
+                padding: 7px;
             }
         }
         
