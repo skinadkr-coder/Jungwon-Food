@@ -4389,36 +4389,130 @@ body.page-about {
     }
 }
 
-/* Header and footer logo image */
-.header .logo a img,
-.footer-brand img {
-    display: block;
-    box-sizing: border-box;
-    border-radius: 50%;
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    object-fit: contain;
-    flex-shrink: 0;
+/* Header and footer circular logo + JungWonFood wordmark */
+.header .logo a,
+.footer-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    text-decoration: none !important;
 }
 
-.header .logo a img {
-    width: 58px;
-    height: 58px;
-    padding: 8px;
+.logo-circle {
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    padding: 8px !important;
+    background: #fff !important;
+    border: 1px solid #d1d5db !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
 }
 
-.footer-brand img {
-    width: 80px;
-    height: 80px;
-    max-height: none;
-    padding: 10px;
+.logo-circle img,
+.header .logo a .logo-circle img,
+.footer-brand .logo-circle img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    display: block !important;
+    box-sizing: border-box !important;
 }
 
-@media (max-width: 1023px) {
-    .header .logo a img {
-        width: 46px;
-        height: 46px;
-        max-height: 46px;
-        padding: 7px;
-    }
+.header .logo .logo-lockup,
+.footer-brand .logo-lockup {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    line-height: 1 !important;
+}
+
+.header .logo .logo-wordmark,
+.header .logo .logo-wordmark span,
+.header .logo .logo-ko,
+.footer-brand .logo-wordmark,
+.footer-brand .logo-wordmark span,
+.footer-brand .logo-ko {
+    font-style: normal !important;
+    font-family: var(--font-primary) !important;
+    font-synthesis: none !important;
+}
+
+.header .logo .logo-wordmark,
+.footer-brand .logo-wordmark {
+    font-size: 25px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+}
+
+.header .logo .logo-j,
+.header .logo .logo-w,
+.footer-brand .logo-j,
+.footer-brand .logo-w {
+    color: #1f5c35 !important;
+    font-weight: 800 !important;
+}
+
+.header .logo .logo-f,
+.footer-brand .logo-f {
+    color: #d99326 !important;
+    font-weight: 800 !important;
+}
+
+.header .logo .logo-rest,
+.footer-brand .logo-rest {
+    color: #222222 !important;
+    font-weight: 700 !important;
+}
+
+.header .logo .logo-ko,
+.footer-brand .logo-ko {
+    margin-top: 0 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    letter-spacing: 2px !important;
+    color: #444444 !important;
+    text-shadow: none !important;
+    white-space: nowrap !important;
+}
+
+.sub-tab-nav .tab-chip {
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    padding: 12px 24px !important;
+    background: #eef2f6 !important;
+    color: #111827 !important;
+    border-radius: 20px !important;
+}
+
+.sub-tab-nav .tab-chip:hover {
+    background: #e2e8f0 !important;
+    color: #111827 !important;
+}
+
+.sub-tab-nav .tab-chip.active {
+    background: #0f172a !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+.header .header-container {
+    height: auto !important;
+    min-height: 76px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
 }
