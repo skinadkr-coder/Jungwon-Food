@@ -4388,3 +4388,28 @@ body.page-about {
         max-height: 520px;
     }
 }
+
+/* Header and footer logo image */
+.header .logo a img {
+    display: block;
+    height: 52px;
+    width: auto;
+    max-height: 52px;
+    object-fit: contain;
+}
+
+.footer-brand img {
+    display: block;
+    width: auto;
+    height: 72px;
+    max-height: 72px;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+@media (max-width: 1023px) {
+    .header .logo a img {
+        height: 40px;
+        max-height: 40px;
+    }
+}

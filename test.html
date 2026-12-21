@@ -37,10 +37,17 @@
             box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
         }
         
-        .logo {
-            color: #D4AF37;
-            font-size: 1.5rem;
-            font-weight: bold;
+        .logo img {
+            display: block;
+            height: 52px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        @media (max-width: 1023px) {
+            .logo img {
+                height: 40px;
+            }
         }
         
         .hamburger {
@@ -157,7 +164,9 @@
 </head>
 <body>
     <header class="header">
-        <div class="logo">정원푸드 TEST</div>
+        <div class="logo">
+            <img src="images/logo.jpg?v=2" alt="정원푸드">
+        </div>
         <button class="hamburger" id="hamburger">
             <span></span>
             <span></span>
